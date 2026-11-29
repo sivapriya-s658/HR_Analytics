@@ -1,2 +1,2 @@
 # HR_Analytics
-An HR Analytics project involving data preprocessing, employee data analysis, and interactive dashboard development using Excel and Power BI.
+HR Analytics using Microsoft Excel and Power BI. This project focuses on data cleaning, preprocessing, and visualization to analyze employee demographics, workforce distribution, performance trends, employee engagement, and attrition patterns through interactive dashboards and meaningful insights.
