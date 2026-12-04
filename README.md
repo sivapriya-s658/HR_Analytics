@@ -1,4 +1,3 @@
-# HR_Analytics
 # 📊 HR Management Analytics & Interactive Power BI Dashboard
 
 ### Turning Employee Data into Meaningful Workforce Insights
